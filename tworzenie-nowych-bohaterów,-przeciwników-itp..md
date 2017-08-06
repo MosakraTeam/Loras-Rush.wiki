@@ -1,3 +1,5 @@
+## Sprity pasujące do konwencji gry znajdziesz [TU](https://www.spriters-resource.com/pc_computer/diablo2diablo2lordofdestruction/)
+
 * Jeżeli chcesz utworzyć bohatera skopiuj folder **"heroes/hBarb"**.
 * Jeżeli chcesz utworzyć przeciwnika skopiuj folder **"heroes/spikeFiend"**.
 
