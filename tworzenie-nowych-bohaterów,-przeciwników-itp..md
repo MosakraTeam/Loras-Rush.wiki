@@ -11,14 +11,10 @@ _Od teraz bohatera/przeciwnika bd nazywał spritem._
 
 * Otwórz plik **"hero.lua"**
 
-* Poustawiaj odpowiednie wysokości i szerokości dla wszystkich **sheetOption** w pliku
+* na samej górze znajdziesz dwie zmienne
 
-Przykładowe nazewnictwo: **"h_neutral_SheetOption"** oznacz, że opcje odnoszą się do obrazka **"neutral.png"**
+* zmienna **folder** to nazwa folderu/sprita 
 
-* We wszystkich funkcjach **"newImageSheet"** zmień folder **"hBarb"** na własny (ten w którym się znajdujesz)
+* zmienną sheetOptions uzupełnij wg wytycznych z komentarza
 
-* Jeżeli prędkość którejś animacji nie pasuje do bohatera można ją zmienić zmiennymi na samej górze pliku
-
-Przykładowe nazewnictwo: zmienna **"neutralTime"** odnosi się do pliku **"neutral.png"** i sheetOption "h_neutral_SheetOption"
-
-* W funkcji **hero** umieszczone są statystyki sprite (**h['stats']**). Można je dowolnie zmieniać
+* zapisz. cała reszta zostanie zrobiona automatycznie przez funkcje :)
