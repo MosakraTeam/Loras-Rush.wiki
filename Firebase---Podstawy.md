@@ -1,0 +1,1 @@
+[TUTEJ](http://feedback.coronalabs.com/forums/188732-corona-feature-requests-feedback/suggestions/13928331-full-support-for-google-firebase)
